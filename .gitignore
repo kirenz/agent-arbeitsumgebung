@@ -43,3 +43,6 @@ slides/.env
 slides/exports/
 
 /.quarto/
+
+# Folien: Python-Cache des Bauskripts
+slides/__pycache__/

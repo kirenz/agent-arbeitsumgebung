@@ -1,0 +1,54 @@
+---
+title: "PDFs als Quelle"
+subtitle: "Produktiv mit einem Agenten arbeiten · Mit Material arbeiten"
+author: "Prof. Dr. Jan Kirenz"
+lang: de
+format:
+  revealjs:
+    width: 1600
+    height: 900
+    theme: [default, theme/original-theme.scss]
+    css:
+      - theme/fonts/fonts.css
+      - theme/semester.css
+      - theme/assist.css
+      - kurs.css
+    include-after-body:
+      - text: '<script src="theme/assist.js"></script>'
+    template-partials:
+      - theme/title-slide.html
+    toc: false
+    embed-resources: true
+    html-math-method: mathml
+    incremental: false
+    navigation-mode: linear
+    transition: none
+    background-transition: fade
+    scrollable: true
+    slide-number: false
+    footer: "Produktiv mit einem Agenten arbeiten | PDFs als Quelle"
+---
+
+## Ein PDF kennt Positionen, keine Tabellenzeilen {#positionen .assist-slide}
+
+{{< include includes/l09/positionen.html >}}
+
+::: {.notes}
+Drei Klicks, etwa 2 Minuten. Ausgangsbild: drei Zeilen der Beispiel-Preisliste, wie sie auf der Seite zu sehen sind. Klick 1: Gespeichert sind einzelne Wörter und Zahlen mit ihrer Position, die Werte sind vereinfacht. Klick 2: Ordnet eine Umwandlung die Positionen falsch zu, landet ein Preis in der falschen Zeile; das sieht formal richtig aus. Klick 3: Kernaussage. Ein PDF ist für den Druck gemacht. Überleitung: Als Nächstes die Frage, warum gilt: Das Original bleibt Beleg, der Agent arbeitet mit der Textfassung.
+:::
+
+## Das Original bleibt Beleg, der Agent arbeitet mit der Textfassung {#stichprobe .assist-slide}
+
+{{< include includes/l09/stichprobe.html >}}
+
+::: {.notes}
+Drei Klicks, etwa 3 Minuten. Ausgangsbild: das Original in quellen/original, unverändert. Klick 1: Der Agent legt die Markdown-Fassung mit demselben Namen in quellen/text an und nennt die Zeilenzahl und drei Werte mit Seite und Zeile. Klick 2: Drei Prüfstellen: Zeilenzahl, zwei Zahlen, Reihenfolge einer Überschrift. Fehler entstehen meist in Tabellen, Fußnoten und zweispaltigen Seiten. Klick 3: Kernaussage. Nennt der Agent eine Zeile mehr, hat er meist die Kopfzeile mitgezählt. Überleitung: Als Nächstes die Frage, warum gilt: Ein gescanntes PDF enthält Bilder statt Text.
+:::
+
+## Ein gescanntes PDF enthält Bilder statt Text {#scan .assist-slide}
+
+{{< include includes/l09/scan.html >}}
+
+::: {.notes}
+Drei Klicks, etwa 2 Minuten. Ausgangsbild: zwei PDFs, die gleich aussehen. Klick 1: Im PDF mit Textebene lässt sich eine Zeile mit der Maus markieren, die Textfassung wird vollständig. Klick 2: Im gescannten PDF lässt sich nichts markieren, die Textfassung bleibt leer oder enthält falsche Zeichen. Dann zuerst eine Texterkennung (OCR) nutzen, viele PDF-Programme und Scanner bieten das an. Klick 3: Kernaussage, die Prüfung vor dem Auftrag. Überleitung: Zurück in die Lektion, dort folgt die Übung am eigenen Ordner.
+:::

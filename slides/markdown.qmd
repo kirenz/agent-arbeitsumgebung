@@ -1,0 +1,54 @@
+---
+title: "Markdown: Rohtext und Vorschau"
+subtitle: "Produktiv mit einem Agenten arbeiten · Grundlagen"
+author: "Prof. Dr. Jan Kirenz"
+lang: de
+format:
+  revealjs:
+    width: 1600
+    height: 900
+    theme: [default, theme/original-theme.scss]
+    css:
+      - theme/fonts/fonts.css
+      - theme/semester.css
+      - theme/assist.css
+      - kurs.css
+    include-after-body:
+      - text: '<script src="theme/assist.js"></script>'
+    template-partials:
+      - theme/title-slide.html
+    toc: false
+    embed-resources: true
+    html-math-method: mathml
+    incremental: false
+    navigation-mode: linear
+    transition: none
+    background-transition: fade
+    scrollable: true
+    slide-number: false
+    footer: "Produktiv mit einem Agenten arbeiten | Markdown: Rohtext und Vorschau"
+---
+
+## Der Agent liest den Rohtext, der Chat zeigt die Vorschau {#rohtext .assist-slide}
+
+{{< include includes/l05/rohtext.html >}}
+
+::: {.notes}
+Drei Klicks, etwa 2 Minuten. Ausgangsbild: terminwunsch.md links als Rohtext mit allen Zeichen, rechts als Vorschau. Klick 1: Raute am Zeilenanfang macht die Überschrift, Strich den Listenpunkt; diese Zeichen hat der Agent im ersten Auftrag selbst gesetzt. Klick 2: Auf die Frage nach dem Kanal findet der Agent die Zeile „- Kanal: E-Mail“ im Rohtext. Klick 3: Kernaussage. Der Chat zeigt Markdown meist als Vorschau, deshalb erscheinen Dateien dort formatiert. Überleitung: Als Nächstes die Frage, warum gilt: Eine Word-Datei ist ein Paket, eine Markdown-Datei nur Text.
+:::
+
+## Eine Word-Datei ist ein Paket, eine Markdown-Datei nur Text {#paket .assist-slide}
+
+{{< include includes/l05/paket.html >}}
+
+::: {.notes}
+Drei Klicks, etwa 2 Minuten. Ausgangsbild: derselbe Terminwunsch als .docx und als .md. Klick 1: Entpackt besteht die Word-Datei aus mehreren XML-Dateien, der Text steckt zwischen Formatierungsangaben. Ein Agent muss sie erst entpacken, und nicht jeder kann das. Klick 2: Die Markdown-Datei hat fünf Zeilen. Klick 3: Kernaussage. Die Dateien lassen sich auch mit jedem Texteditor öffnen. Überleitung: Als Nächstes die Frage, warum gilt: Vor dem Speichern zeigt der Zeilenvergleich genau die eine Änderung.
+:::
+
+## Vor dem Speichern zeigt der Zeilenvergleich genau die eine Änderung {#zeilenvergleich .assist-slide}
+
+{{< include includes/l05/vergleich.html >}}
+
+::: {.notes}
+Drei Klicks, etwa 2 Minuten. Ausgangsbild: der Auftrag aus Schritt 3 und die Datei. Klick 1: Der Zeilenvergleich zeigt die alte Zeile mit Minus in peach und die neue mit Plus in mint. Klick 2: Die übrigen Zeilen bleiben unverändert, die App fragt vor dem Speichern; die Anzeige „+1 −1“ öffnet in vielen Apps die Änderungsansicht. Klick 3: Kernaussage. Jede Zeile der Datei erscheint als eigene Zeile im Vergleich, das geht nur mit reinem Text. Überleitung: Zurück in die Lektion, dort folgt die Übung am eigenen Ordner.
+:::

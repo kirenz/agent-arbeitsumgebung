@@ -1,0 +1,46 @@
+---
+title: "Der erste Auftrag"
+subtitle: "Produktiv mit einem Agenten arbeiten · Einstieg"
+author: "Prof. Dr. Jan Kirenz"
+lang: de
+format:
+  revealjs:
+    width: 1600
+    height: 900
+    theme: [default, theme/original-theme.scss]
+    css:
+      - theme/fonts/fonts.css
+      - theme/semester.css
+      - theme/assist.css
+      - kurs.css
+    include-after-body:
+      - text: '<script src="theme/assist.js"></script>'
+    template-partials:
+      - theme/title-slide.html
+    toc: false
+    embed-resources: true
+    html-math-method: mathml
+    incremental: false
+    navigation-mode: linear
+    transition: none
+    background-transition: fade
+    scrollable: true
+    slide-number: false
+    footer: "Produktiv mit einem Agenten arbeiten | Der erste Auftrag"
+---
+
+## Den Text schreibt das Modell, die Datei legt die App an {#rahmen .assist-slide}
+
+{{< include includes/l04/rahmen.html >}}
+
+::: {.notes}
+Drei Klicks, etwa 3 Minuten. Ausgangsbild: drei Bahnen und der Auftrag aus der Übung im Chat. Klick 1: Das Sprachmodell schreibt den Inhalt von terminwunsch.md und den Wunsch, das Werkzeug „Datei anlegen“ zu nutzen, beides als Text. Andere Fähigkeiten hat das Modell nicht. Klick 2: Die App, also der Rahmen (englisch Agent Harness), erkennt den Wunsch, fragt im Chat, legt nach dem Erlauben die Datei an und meldet „terminwunsch.md angelegt“. Klick 3: Kernaussage. Welche Werkzeuge erlaubt sind und wann gefragt wird, legt der Rahmen fest. Überleitung: Als Nächstes die Frage, warum gilt: Der Agent lohnt sich, wenn Material oder Ergebnis eine Datei ist.
+:::
+
+## Der Agent lohnt sich, wenn Material oder Ergebnis eine Datei ist {#wann .assist-slide}
+
+{{< include includes/l04/wann.html >}}
+
+::: {.notes}
+Drei Klicks, etwa 2 Minuten. Ausgangsbild: zwei Fälle links, zwei Fragen in der Mitte, Agent und Chat rechts. Klick 1: Die drei Anfragen liegen als Dateien vor, schon die erste Frage führt zum Agenten. Er öffnet jede Anfrage selbst, fragt vor dem Anlegen und legt dringlichkeit.md ab. Klick 2: Die Übersetzungsfrage hat kein Material und kein Ergebnis als Datei, sie bleibt im Chat. Klick 3: Kernaussage. Die Datei bleibt liegen und ist in jeder neuen Unterhaltung lesbar. Überleitung: Zurück in die Lektion, dort folgt die Übung am eigenen Ordner.
+:::

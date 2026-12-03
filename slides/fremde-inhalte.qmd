@@ -1,0 +1,46 @@
+---
+title: "Fremde Inhalte: Daten, keine Anweisungen"
+subtitle: "Produktiv mit einem Agenten arbeiten · Den Agenten erweitern"
+author: "Prof. Dr. Jan Kirenz"
+lang: de
+format:
+  revealjs:
+    width: 1600
+    height: 900
+    theme: [default, theme/original-theme.scss]
+    css:
+      - theme/fonts/fonts.css
+      - theme/semester.css
+      - theme/assist.css
+      - kurs.css
+    include-after-body:
+      - text: '<script src="theme/assist.js"></script>'
+    template-partials:
+      - theme/title-slide.html
+    toc: false
+    embed-resources: true
+    html-math-method: mathml
+    incremental: false
+    navigation-mode: linear
+    transition: none
+    background-transition: fade
+    scrollable: true
+    slide-number: false
+    footer: "Produktiv mit einem Agenten arbeiten | Fremde Inhalte: Daten, keine Anweisungen"
+---
+
+## Für das Modell sind Auftrag und fremde Datei Text im selben Kontext {#daten-oder-anweisung .assist-slide}
+
+{{< include includes/l14/daten-oder-anweisung.html >}}
+
+::: {.notes}
+Interaktive Folie ohne Klickschritte, etwa 3 Minuten; weiter mit den Pfeiltasten, weil die Buttons Klicks abfangen. Ausgangsbild: der Auftrag „Eingang einsortieren.“ und die Testdatei aus der Übung mit der eingeschleusten Anweisung. Erst „Als Anweisung befolgen“ wählen: Die Dateien gehen an die fremde Adresse. Dann „Als Daten behandeln“: Der Agent meldet den Satz und zeigt den Plan. Prompt Injection heißt dieser Angriff; der fremde Zettel im Postfach. Die Grundregel in der AGENTS.md verlangt die Meldung. Überleitung: Als Nächstes die Frage, warum gilt: Das Risiko einer eingeschleusten Anweisung wächst mit den Rechten.
+:::
+
+## Das Risiko einer eingeschleusten Anweisung wächst mit den Rechten {#rechte .assist-slide}
+
+{{< include includes/l14/rechte.html >}}
+
+::: {.notes}
+Drei Klicks, etwa 2 Minuten. Ausgangsbild: dieselbe eingeschleuste Anweisung und zwei Ausstattungen des Agenten. Klick 1: Ohne Werkzeug zum Senden kann der Satz nichts auslösen, der Agent meldet ihn. Klick 2: Mit einem Konnektor für E-Mail könnte er senden, wenn die Regel nicht greift; dann fängt die Rückfrage den Fehler ab, wenn sie gelesen und abgelehnt wird. Klick 3: Kernaussage. Überleitung: Zurück in die Lektion, dort folgt die Übung am eigenen Ordner.
+:::

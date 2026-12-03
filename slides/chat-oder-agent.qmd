@@ -1,0 +1,70 @@
+---
+title: "Was ein KI-Agent tut"
+subtitle: "Produktiv mit einem Agenten arbeiten · Einstieg"
+author: "Prof. Dr. Jan Kirenz"
+lang: de
+format:
+  revealjs:
+    width: 1600
+    height: 900
+    theme: [default, theme/original-theme.scss]
+    css:
+      - theme/fonts/fonts.css
+      - theme/semester.css
+      - theme/assist.css
+      - kurs.css
+    include-after-body:
+      - text: '<script src="theme/assist.js"></script>'
+    template-partials:
+      - theme/title-slide.html
+    toc: false
+    embed-resources: true
+    html-math-method: mathml
+    incremental: false
+    navigation-mode: linear
+    transition: none
+    background-transition: fade
+    scrollable: true
+    slide-number: false
+    footer: "Produktiv mit einem Agenten arbeiten | Was ein KI-Agent tut"
+---
+
+## Ein Chat beantwortet Text, ein Agent erledigt die Aufgabe im Ordner {#vergleich .assist-slide}
+
+{{< include includes/l01/vergleich.html >}}
+
+::: {.notes}
+Drei Klicks, etwa 2 Minuten. Ausgangsbild: dieselbe Beschwerde zweimal, oben für den Chat, unten für den Agenten. Die Kundin hat zu einer für Freitag zugesagten Reparatur keine Nachricht bekommen. Klick 1: Mit dem Chat läuft alles über Kopieren und Abtippen, beide Übergaben in peach. Klick 2: Der Agent bekommt ein Ziel, liest selbst im Ordner und legt den Entwurf nach einer Rückfrage ab. Klick 3: Kernaussage. Überleitung: Wie der Agent vom Ziel zum Entwurf kommt, zeigt die Schleife.
+:::
+
+## Der Agent arbeitet in einer Schleife, bis das Ziel erreicht ist {#schleife .assist-slide}
+
+{{< include includes/l01/schleife.html >}}
+
+::: {.notes}
+Drei Klicks, etwa 3 Minuten. Ausgangsbild: Ziel und die vier Stationen ohne Inhalt. Klick 1: Runde 1 am Fall. Beobachten heißt hier, die Beschwerde lesen. Überlegen: Für die Antwort fehlt der Stand der Reparatur. Handeln: Das Werkzeug „Ordner durchsuchen“ findet keinen Auftrag. Klick 2: Das Ergebnis geht zurück, die Schleife beginnt von vorn. Der Agent plant einen Entwurf mit Lücke, fragt vor dem Anlegen und legt ihn ab; das Ziel ist erreicht. Klick 3: Kernaussage. „Überlegen“ meint Verarbeiten und Planen im Programm, nicht menschliches Nachdenken. Überleitung: Als Nächstes die Frage, warum gilt: Jede neue Unterhaltung beginnt ohne Erinnerung an die vorige.
+:::
+
+## Jede neue Unterhaltung beginnt ohne Erinnerung an die vorige {#gedaechtnis .assist-slide}
+
+{{< include includes/l01/gedaechtnis.html >}}
+
+::: {.notes}
+Drei Klicks, etwa 2 Minuten. Ausgangsbild: Am Montag erfährt der Agent im Chat, dass die Reparatur fertig ist. Am Dienstag beginnt eine neue Unterhaltung. Klick 1: Der Montag verblasst, die neue Unterhaltung kennt die Angabe nicht, Antwort in peach. Klick 2: Steht die Angabe als Datei im Ordner, liest der Agent sie selbst, Antwort in mint. Klick 3: Kernaussage. Der Vergleich aus der Lektion: Der Agent ähnelt einem neuen Mitarbeiter mit Zugang zur Ablage, der sich nicht von selbst an gestern erinnert. Überleitung: Als Nächstes die Frage, warum gilt: Coding-Agenten arbeiten auf dem eigenen Rechner in einem Ordner.
+:::
+
+## Coding-Agenten arbeiten auf dem eigenen Rechner in einem Ordner {#orte .assist-slide}
+
+{{< include includes/l01/drei-orte.html >}}
+
+::: {.notes}
+Drei Klicks, etwa 2 Minuten. Ausgangsbild: drei Orte, an denen Agenten arbeiten. Klick 1: An allen drei läuft dieselbe Schleife. Klick 2: Der eigene Rechner wird hervorgehoben. Der Coding-Agent liest, legt an und ändert Dateien in einem Ordner. Entwickelt wurde er für Programmcode, er arbeitet aber mit jeder Textdatei. Beispiele: Claude Code, Codex, Antigravity; Cursor arbeitet ähnlich. Klick 3: Kernaussage. Gearbeitet wird in der App des Anbieters, im Mittelpunkt steht ihr Chat. Überleitung: Als Nächstes die Frage, warum gilt: Vier Bausteine machen aus dem Ordner eine Arbeitsumgebung.
+:::
+
+## Vier Bausteine machen aus dem Ordner eine Arbeitsumgebung {#bausteine .assist-slide}
+
+{{< include includes/l01/bausteine.html >}}
+
+::: {.notes}
+Drei Klicks, etwa 2 Minuten. Ausgangsbild: der Agent als neuer Mitarbeiter, fachlich fit, ohne Kenntnis des Betriebs. Klick 1: Ordner und AGENTS.md, beide gelb, weil es Dateien sind. Klick 2: Skills und MCP. Klick 3: Kernaussage, die Übersicht bleibt stehen. Jeder Baustein hat im Kurs eine eigene Lektion. Überleitung: Zuerst die Wahl zwischen eigenem Projekt und Beispielprojekt, dann die App.
+:::

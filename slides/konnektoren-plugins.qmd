@@ -1,0 +1,46 @@
+---
+title: "Konnektoren und Plugins"
+subtitle: "Produktiv mit einem Agenten arbeiten · Den Agenten erweitern"
+author: "Prof. Dr. Jan Kirenz"
+lang: de
+format:
+  revealjs:
+    width: 1600
+    height: 900
+    theme: [default, theme/original-theme.scss]
+    css:
+      - theme/fonts/fonts.css
+      - theme/semester.css
+      - theme/assist.css
+      - kurs.css
+    include-after-body:
+      - text: '<script src="theme/assist.js"></script>'
+    template-partials:
+      - theme/title-slide.html
+    toc: false
+    embed-resources: true
+    html-math-method: mathml
+    incremental: false
+    navigation-mode: linear
+    transition: none
+    background-transition: fade
+    scrollable: true
+    slide-number: false
+    footer: "Produktiv mit einem Agenten arbeiten | Konnektoren und Plugins"
+---
+
+## Ein Konnektor ist ein Zugang, ein Plugin ein gepackter Werkzeugkoffer {#unterschied .assist-slide}
+
+{{< include includes/l13/konnektor-plugin.html >}}
+
+::: {.notes}
+Drei Klicks, etwa 2 Minuten. Ausgangsbild: links der Agent und ein E-Mail-Dienst, rechts leer. Klick 1: Ein Konnektor verbindet den Agenten mit dem Dienst, die Anmeldung läuft im Browser; technisch ist er oft ein MCP-Server mit Oberfläche. mail_senden in peach, weil es nach außen wirkt. Klick 2: Ein Plugin bündelt Skill, Regeln, MCP-Server und Automatismus und lässt sich als Ganzes ein- und ausschalten. Klick 3: Kernaussage. Die Namen unterscheiden sich je Werkzeug, Stand 18.10.2026. Überleitung: Als Nächstes die Frage, warum gilt: Drei Fragen entscheiden, ob ein Paket eingeschaltet bleibt.
+:::
+
+## Drei Fragen entscheiden, ob ein Paket eingeschaltet bleibt {#drei-fragen .assist-slide}
+
+{{< include includes/l13/drei-fragen.html >}}
+
+::: {.notes}
+Drei Klicks, etwa 2 Minuten. Ausgangsbild: drei Fragen und der Platz in einer Sitzung. Klick 1: Herkunft. Pakete aus unbekannter Quelle erst nach Prüfung der IT einschalten. Klick 2: Rechte. Zuerst nur lesen, alles darüber hinaus nur mit Rückfrage vor jeder Aktion. Klick 3: Nutzen. Ein ungenutztes Paket belegt in jeder Sitzung Platz, der für das eigene Material fehlt; abgeschaltet wird er frei. Dazu die Kernaussage. Überleitung: Zurück in die Lektion, dort folgt die Übung am eigenen Ordner.
+:::

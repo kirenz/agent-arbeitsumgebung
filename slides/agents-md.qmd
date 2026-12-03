@@ -1,0 +1,54 @@
+---
+title: "AGENTS.md: die Hausordnung per Interview"
+subtitle: "Produktiv mit einem Agenten arbeiten · Projekt einrichten"
+author: "Prof. Dr. Jan Kirenz"
+lang: de
+format:
+  revealjs:
+    width: 1600
+    height: 900
+    theme: [default, theme/original-theme.scss]
+    css:
+      - theme/fonts/fonts.css
+      - theme/semester.css
+      - theme/assist.css
+      - kurs.css
+    include-after-body:
+      - text: '<script src="theme/assist.js"></script>'
+    template-partials:
+      - theme/title-slide.html
+    toc: false
+    embed-resources: true
+    html-math-method: mathml
+    incremental: false
+    navigation-mode: linear
+    transition: none
+    background-transition: fade
+    scrollable: true
+    slide-number: false
+    footer: "Produktiv mit einem Agenten arbeiten | AGENTS.md: die Hausordnung per Interview"
+---
+
+## Regeln aus dem Chat gelten nur in dieser Unterhaltung {#sitzungen .assist-slide}
+
+{{< include includes/l08/sitzungen.html >}}
+
+::: {.notes}
+Drei Klicks, etwa 2 Minuten. Ausgangsbild: In Sitzung 1 wird die Regel im Chat genannt, der Entwurf hält sie ein. Klick 1: Sitzung 2 ist ein neuer Chat, die Regel fehlt, der Betrag steht als „45 Euro“ da. Klick 2: Die Regel steht als P1 in der AGENTS.md; der Agent liest sie zu Beginn jeder Sitzung von selbst, der Betrag stimmt. Klick 3: Kernaussage. Die AGENTS.md ist die Hausordnung des neuen Mitarbeiters. Überleitung: Als Nächstes die Frage, warum gilt: Eine prüfbare Regel erkennt man am Ergebnis.
+:::
+
+## Eine prüfbare Regel erkennt man am Ergebnis {#pruefbar .assist-slide}
+
+{{< include includes/l08/pruefbar.html >}}
+
+::: {.notes}
+Drei Klicks, etwa 2 Minuten. Ausgangsbild: ein Antwortentwurf im Beispielprojekt. Klick 1: „Schreibe sorgfältig“ lässt sich am Entwurf nicht entscheiden. Klick 2: Die Projektregeln P1 und P2 aus dem Beispielprojekt machen die zwei Verstöße sichtbar: „45 Euro“ statt „45,00 EUR“, „ab Donnerstag“ ohne Datum und Uhrzeit. Klick 3: Kernaussage. Fünf bis zehn Regeln wirken besser als ein langes Handbuch, weil der Agent die Datei bei jedem Auftrag liest. Regeln senken das Risiko, sie garantieren nichts. Überleitung: Als Nächstes die Frage, warum gilt: Die Regeln stehen an einem Ort, andere Dateien verweisen dorthin.
+:::
+
+## Die Regeln stehen an einem Ort, andere Dateien verweisen dorthin {#ein-ort .assist-slide}
+
+{{< include includes/l08/ein-ort.html >}}
+
+::: {.notes}
+Drei Klicks, etwa 2 Minuten. Ausgangsbild: AGENTS.md links, drei Werkzeuge rechts. Klick 1: Codex und Antigravity lesen AGENTS.md direkt. Klick 2: Claude Code erwartet CLAUDE.md; eine kleine CLAUDE.md mit der Zeile @AGENTS.md verweist auf die Hausordnung. Klick 3: Kernaussage. Stand 18.10.2026; das Format betreut die Agentic AI Foundation unter dem Dach der Linux Foundation (agents.md). Weicht ein Werkzeug ab, gilt seine Selbstauskunft. Überleitung: Zurück in die Lektion, dort folgt die Übung am eigenen Ordner.
+:::
