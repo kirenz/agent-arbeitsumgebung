@@ -34,6 +34,9 @@ slides/**/*.html
 # sind KEINE Build-Artefakte, sondern Quellcode und müssen ins Repo.
 !slides/title-slide.html
 !slides/includes/*.html
+!slides/includes/**/
+!slides/includes/**/*.html
+!slides/theme/*.html
 
 # Env-Files mit Secrets
 .env

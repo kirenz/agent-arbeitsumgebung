@@ -1,0 +1,11 @@
+<section id="$idprefix$title-slide" class="tt-slide"$for(title-slide-attributes/pairs)$ $it.key$="$it.value$"$endfor$>
+  <!-- Generische Titelfolie im KI-Grundlagen-Stil: Punktnetz in den Kapitelfarben (assist.js), Titel mit Verlauf.
+       Für einen Titel, der Token für Token entsteht, die Fassung aus KI-Grundlagen WS 26/27 kopieren und tt-tok-Spans mit data-c setzen. -->
+  <canvas class="tt-bg" aria-hidden="true"></canvas>
+  <p class="tt-kicker">$if(subtitle)$$subtitle$$endif$</p>
+  <h1 class="title tt-title" aria-label="$title$">
+    <span class="tt-line tt-grad" style="background:linear-gradient(90deg,#f5a97f,#eed49f 30%,#a6da95 55%,#8bd5ca 75%,#b7bdf8);-webkit-background-clip:text;background-clip:text;color:transparent;white-space:normal">$title$</span>
+    <span class="tt-cand" aria-hidden="true"></span>
+  </h1>
+  <p class="tt-meta">$for(author)$$author$$sep$, $endfor$$if(institute)$ <span>·</span> $institute$$endif$</p>
+</section>
