@@ -1,0 +1,46 @@
+---
+title: "MCP: Zugänge zu anderen Systemen"
+subtitle: "Produktiv mit einem Agenten arbeiten · Den Agenten erweitern"
+author: "Prof. Dr. Jan Kirenz"
+lang: de
+format:
+  revealjs:
+    width: 1600
+    height: 900
+    theme: [default, theme/original-theme.scss]
+    css:
+      - theme/fonts/fonts.css
+      - theme/semester.css
+      - theme/assist.css
+      - kurs.css
+    include-after-body:
+      - text: '<script src="theme/assist.js"></script>'
+    template-partials:
+      - theme/title-slide.html
+    toc: false
+    embed-resources: true
+    html-math-method: mathml
+    incremental: false
+    navigation-mode: linear
+    transition: none
+    background-transition: fade
+    scrollable: true
+    slide-number: false
+    footer: "Produktiv mit einem Agenten arbeiten | MCP: Zugänge zu anderen Systemen"
+---
+
+## MCP macht aus vielen Einzelanschlüssen einen Standard {#standard .assist-slide}
+
+{{< include includes/l12/standard.html >}}
+
+::: {.notes}
+Drei Klicks, etwa 2 Minuten. Ausgangsbild: drei Agenten links, vier Systeme rechts. Klick 1: Ohne Standard braucht jede Kombination einen eigenen Anschluss, zwölf Linien in peach. Klick 2: Mit MCP (Model Context Protocol) stellt jedes System einen Server bereit, den jeder Agent versteht, sieben Linien. Klick 3: Kernaussage. Der MCP-Server ist das Programm, das ein System für den Agenten zugänglich macht. Überleitung: Als Nächstes die Frage, warum gilt: Ein MCP-Server öffnet nur, was freigeschaltet ist.
+:::
+
+## Ein MCP-Server öffnet nur, was freigeschaltet ist {#tueren .assist-slide}
+
+{{< include includes/l12/tueren.html >}}
+
+::: {.notes}
+Drei Klicks, etwa 2 Minuten. Ausgangsbild: der Agent im Ordner mit einer Zugangskarte, vier Türen. Der Vergleich aus der Lektion: MCP funktioniert wie ein Schließsystem, eine Karte öffnet viele Türen, aber nur die freigeschalteten. Klick 1: Lesende Werkzeuge in lavender. Klick 2: Ändernde Werkzeuge in peach; die Buchhaltung bleibt zu. Klick 3: Kernaussage. Nur Server aus vertrauenswürdigen Quellen anbinden, im Unternehmen mit Freigabe der IT. Überleitung: Zurück in die Lektion, dort folgt die Übung am eigenen Ordner.
+:::

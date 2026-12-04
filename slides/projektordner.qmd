@@ -1,0 +1,46 @@
+---
+title: "Das Projekt beschreiben: README.md per Interview"
+subtitle: "Produktiv mit einem Agenten arbeiten · Projekt einrichten"
+author: "Prof. Dr. Jan Kirenz"
+lang: de
+format:
+  revealjs:
+    width: 1600
+    height: 900
+    theme: [default, theme/original-theme.scss]
+    css:
+      - theme/fonts/fonts.css
+      - theme/semester.css
+      - theme/assist.css
+      - kurs.css
+    include-after-body:
+      - text: '<script src="theme/assist.js"></script>'
+    template-partials:
+      - theme/title-slide.html
+    toc: false
+    embed-resources: true
+    html-math-method: mathml
+    incremental: false
+    navigation-mode: linear
+    transition: none
+    background-transition: fade
+    scrollable: true
+    slide-number: false
+    footer: "Produktiv mit einem Agenten arbeiten | Das Projekt beschreiben: README.md per Interview"
+---
+
+## Erst Interview und Vorschlag, angelegt wird nach der Freigabe {#interview .assist-slide}
+
+{{< include includes/l07/interview.html >}}
+
+::: {.notes}
+Drei Klicks, etwa 3 Minuten. Ausgangsbild: vier Stationen. Klick 1: Der Agent fragt eine Frage nach der anderen: Vorhaben und Zweck, Beteiligte als Rollen, Material, wiederkehrende Aufgaben. Aus den Antworten entsteht ein Vorschlag mit Unterordnern und den vier Abschnitten der README.md; angelegt ist noch nichts. Klick 2: Die Freigabe in peach, dann legt der Agent genau den Vorschlag an und nennt alles in der Schlussmeldung. Klick 3: Kernaussage. README heißt „lies mich“: Menschen lesen sie, und der Agent liest sie für den Überblick. Überleitung: Als Nächstes die Frage, warum gilt: „offen:“ statt erfinden macht eine Lücke sichtbar.
+:::
+
+## „offen:“ statt erfinden macht eine Lücke sichtbar {#offen .assist-slide}
+
+{{< include includes/l07/offen.html >}}
+
+::: {.notes}
+Drei Klicks, etwa 2 Minuten. Ausgangsbild: Abschnitt Material der README.md, der Ablageort der Preisliste wurde im Interview nicht genannt. Klick 1: Ein erfundener Ordner fällt im fertigen Text nicht auf. Klick 2: Der Auftrag verlangt „offen:“ für alles, was nicht gesagt wurde; die Lücke bleibt sichtbar. Klick 3: Später im Chat ergänzt, mint, mit der Kernaussage. Die Grenzen im Auftrag senken das Risiko, sie schließen es nicht aus; deshalb wird der Vorschlag vor der Freigabe geprüft. Überleitung: Zurück in die Lektion, dort folgt die Übung am eigenen Ordner.
+:::

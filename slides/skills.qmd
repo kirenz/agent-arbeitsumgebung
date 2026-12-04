@@ -1,0 +1,54 @@
+---
+title: "Skills: Abläufe, die bleiben"
+subtitle: "Produktiv mit einem Agenten arbeiten · Den Agenten erweitern"
+author: "Prof. Dr. Jan Kirenz"
+lang: de
+format:
+  revealjs:
+    width: 1600
+    height: 900
+    theme: [default, theme/original-theme.scss]
+    css:
+      - theme/fonts/fonts.css
+      - theme/semester.css
+      - theme/assist.css
+      - kurs.css
+    include-after-body:
+      - text: '<script src="theme/assist.js"></script>'
+    template-partials:
+      - theme/title-slide.html
+    toc: false
+    embed-resources: true
+    html-math-method: mathml
+    incremental: false
+    navigation-mode: linear
+    transition: none
+    background-transition: fade
+    scrollable: true
+    slide-number: false
+    footer: "Produktiv mit einem Agenten arbeiten | Skills: Abläufe, die bleiben"
+---
+
+## Ein Skill wird erst geladen, wenn ein Auftrag passt {#laden .assist-slide}
+
+{{< include includes/l11/laden.html >}}
+
+::: {.notes}
+Drei Klicks, etwa 3 Minuten. Ausgangsbild: was der Agent zu Beginn einer Sitzung kennt, die AGENTS.md ganz, von jedem Skill nur Name und Beschreibung. Klick 1: Der Auftrag „Eingang einsortieren.“ passt zur Beschreibung von eingang-einsortieren. Klick 2: Erst jetzt liest der Agent die sechs Schritte aus der SKILL.md. Klick 3: Kernaussage. Deshalb belegen Skills in einer Sitzung kaum Platz. Das Format ist offen (agentskills.io) und wird von vielen Agenten gelesen. Überleitung: Als Nächstes die Frage, warum gilt: Zwei Wörter lösen den ganzen Ablauf aus.
+:::
+
+## Zwei Wörter lösen den ganzen Ablauf aus {#einsortieren .assist-slide}
+
+{{< include includes/l11/einsortieren.html >}}
+
+::: {.notes}
+Drei Klicks, etwa 2 Minuten. Ausgangsbild: zwei Dateien im Eingang, wie sie im Alltag ankommen, eine mit Personennamen. Klick 1: In einer neuen Sitzung zeigt der Agent den Plan mit altem Namen, neuem Namen und Zielordner, die Schritte hat niemand im Chat genannt. Klick 2: Nach der Freigabe liegen beide Dateien in anfragen/, der Eingang ist leer. Klick 3: Kernaussage. Viele Werkzeuge rufen einen Skill auch direkt mit Schrägstrich und Namen auf. Überleitung: Als Nächstes die Frage, warum gilt: Regeln gehören in die AGENTS.md, Abläufe auf Abruf in einen Skill.
+:::
+
+## Regeln gehören in die AGENTS.md, Abläufe auf Abruf in einen Skill {#wohin .assist-slide}
+
+{{< include includes/l11/agents-oder-skill.html >}}
+
+::: {.notes}
+Drei Klicks, etwa 2 Minuten. Ausgangsbild: vier Vorgaben aus dem Beispielprojekt in der Mitte. Klick 1: Beträge und Personennamen gelten bei jedem Auftrag, sie wandern in die AGENTS.md. Klick 2: Einsortieren und Wochenbericht laufen nur bei Bedarf, sie werden Skills. Klick 3: Kernaussage. Weitere Kandidaten für Skills stehen in der README.md im Abschnitt Wiederkehrende Aufgaben. Überleitung: Zurück in die Lektion, dort folgt die Übung am eigenen Ordner.
+:::

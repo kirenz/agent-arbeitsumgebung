@@ -12,6 +12,8 @@ project:
     - "agent-arbeitsumgebung/downloads/*"
     - "agent-arbeitsumgebung/images/*"
     - "agent-arbeitsumgebung/images/lektionen/*/*"
+    # Folien (Quarto RevealJS, eigenständige HTML-Dateien aus slides/decks.py)
+    - "slides/*.html"
 
 lang: de
 
