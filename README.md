@@ -1,8 +1,12 @@
 # Produktiv mit einem Agenten arbeiten
 
-Quarto-Buch zum werkzeugneutralen Buchteil „Produktiv mit einem Agenten arbeiten“:
+Folien und Buchrahmen zum werkzeugneutralen Kurs „Produktiv mit einem Agenten arbeiten“:
 Projektordner, Markdown, AGENTS.md, Kontext, PDFs, laufend neue Dateien, Skills,
 MCP sowie Konnektoren und Plugins.
+
+> **Stand:** Die Inhalte stehen vollständig im Kurs auf der Plattform. Die Kapitel
+> dieses Buchs sind nur noch Hinweisseiten mit Link dorthin. Gearbeitet wird hier
+> an den Decks in `slides/` (Quelle `slides/decks.py`).
 
 - Buch: <https://kirenz.github.io/agent-arbeitsumgebung/>
 - Lernplattform: Quellkurs `agent-arbeitsumgebung` im Repo `lernplattform`
